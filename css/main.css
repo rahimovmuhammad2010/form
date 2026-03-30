@@ -1,0 +1,79 @@
+.container{
+    max-width:411px;
+    text-align: center;
+    font-family:"Poppins";
+    margin: 0 auto;
+    padding:40px 20px;
+    box-sizing: border-box;
+    border-radius:5px;
+    margin-top:100px;
+    background: linear-gradient(179.98deg, #1253AA 0.02%, #05243E 99.98%);
+    color:white;
+}
+.heading{
+    margin:0 auto;
+    font-family: "Poppins";
+font-weight: 500;
+font-style: Medium;
+font-size: 30px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+form{
+    display: block;
+    margin-top:50px;
+    backdrop-filter: blur(40px);
+background: linear-gradient(150.33deg, #D9D9D9 0.61%, rgba(217, 217, 217, 0.4) 0.62%, rgba(217, 217, 217, 0.1) 99.44%);
+padding:30px 40px;
+border-radius:5px;
+margin-bottom:70px;
+}
+.form-title{
+    font-family: "Darumadrop One";
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+}
+.form-text{
+    font-family: "Poppins";
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+width: 274px;
+margin:0 auto;
+text-align: start;
+}
+input{
+    display: block;
+    margin:0 auto;
+    text-align: center;
+    width: 274px;
+height: 52px;
+opacity: 1;
+border-radius: 5px;
+border:none;
+outline: none;
+margin-top:70px;
+}
+button{
+    background: #0EA5E9;
+    color:white;
+    display: block;
+    margin:0 auto;
+    text-align: center;
+    width: 274px;
+height: 52px;
+opacity: 1;
+border-radius: 5px;
+border:none;
+outline: none;
+margin-top:20px;
+}
